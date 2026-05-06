@@ -9,7 +9,7 @@
 [![Vite](https://img.shields.io/badge/Vite-4-646CFF?style=flat-square&logo=vite)](https://vitejs.dev)
 [![PWA](https://img.shields.io/badge/PWA-Ready-5A0FC8?style=flat-square)](https://web.dev/progressive-web-apps/)
 
-🌐 **Demo:** [lively-moxie-d93784.netlify.app](https://lively-moxie-d93784.netlify.app)
+🌐 **Demo:** [whimsical-bunny-d9a2c0.netlify.app](https://whimsical-bunny-d9a2c0.netlify.app)
 
 </div>
 
@@ -104,7 +104,7 @@ src/
 ## 🌐 Deploy
 
 Loyiha [Netlify](https://netlify.com) da joylashtirilgan:  
-🔗 **[lively-moxie-d93784.netlify.app](https://lively-moxie-d93784.netlify.app)**
+🔗 **[whimsical-bunny-d9a2c0.netlify.app](https://whimsical-bunny-d9a2c0.netlify.app)**
 
 ---
 
